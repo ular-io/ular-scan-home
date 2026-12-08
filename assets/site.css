@@ -65,7 +65,6 @@ h1, h2, h3, p { margin: 0; }
   line-height: 1.075;
   letter-spacing: -.075em;
 }
-.hero h1 span { color: var(--purple); }
 .intro { max-width: 29rem; margin-block: 22px 25px; color: var(--muted); font-size: 1.075rem; line-height: 1.7; }
 .button {
   display: inline-flex;
@@ -121,7 +120,7 @@ h1, h2, h3, p { margin: 0; }
 .scan-icon::after { width: 11px; height: 1.5px; background: currentColor; }
 .edit-icon::before { width: 11px; height: 11px; border-left: 1.5px solid; border-bottom: 1.5px solid; transform: translate(-2px, 2px); }
 .edit-icon::after { width: 11px; height: 11px; border-right: 1.5px solid; border-top: 1.5px solid; transform: translate(2px, -2px); }
-.ocr-icon::before { content: "Aa"; font-size: .82rem; font-weight: 750; }
+.pdf-icon::before { content: "PDF"; font-size: .61rem; font-weight: 750; }
 
 .screenshots {
   padding-block: 43px 65px;
